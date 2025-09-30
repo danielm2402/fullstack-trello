@@ -1,0 +1,25 @@
+version: "3.8"
+
+services:
+  api:
+    build: .
+    container_name: trello-api
+    ports:
+      - "3001:3001"
+    environment:
+      PORT: 3001
+      MONGO_URI: mongodb://mongo:27017/trello-clone
+      JWT_SECRET: "EJEMPLO-CLAVE-SEGURA"
+    depends_on:
+      - mongo
+
+  mongo:
+    image: mongo:latest
+    container_name: trello-db
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:
