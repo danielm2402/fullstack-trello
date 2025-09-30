@@ -1,4 +1,3 @@
-// src/infrastructure/routes/incidence.routes.ts
 import { Router } from 'express';
 import { MongoIncidenceRepository } from '../repositories/mongo-incidence.repository';
 import { CreateIncidenceUseCase } from '../../application/use-cases/create-incidence.use-case';

@@ -1,4 +1,3 @@
-// src/infrastructure/repositories/mongo-user.repository.ts
 import { User } from '../../domain/entities/user.entity';
 import { UserRepository } from '../../domain/repositories/user.repository';
 import { UserModel } from '../database/user.model';
